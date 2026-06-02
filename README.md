@@ -120,7 +120,7 @@ flutter run -d chrome
 
 ## 🔗 Repositório
 
-🔗 **[COLE AQUI O LINK DO SEU REPOSITÓRIO GITHUB]**
+🔗 **[https://github.com/enzonicolosi/space_connect]**
 
 ---
 
